@@ -1,231 +1,108 @@
 # AI Resume Reviewer
 
-AI Resume Reviewer is an AI-powered career-document platform that helps job seekers upload, analyze, improve, and optimize their resumes for applicant tracking systems (ATS) and real job descriptions.
+> An AI-powered platform that helps job seekers analyze, optimize, and tailor resumes for Applicant Tracking Systems (ATS) and specific job opportunities.
 
-It is designed to turn a generic resume into a clear, professional, ATS-friendly document that better communicates the candidate's skills, experience, and measurable achievements.
+AI Resume Reviewer turns resume feedback into a clear, actionable workflow: upload a resume, extract important information, compare it with a job description, identify gaps, and generate stronger, more relevant content.
 
-## Table of Contents
+## Why This Project?
 
-- [Problem](#problem)
-- [Solution](#solution)
-- [Key Features](#key-features)
-- [MVP Scope](#mvp-minimum-viable-product)
-- [How It Works](#how-it-works)
-- [Resume Analysis](#resume-analysis)
-- [ATS Score](#ats-score)
-- [Resume Rewrite](#resume-rewrite)
-- [Job Matching](#job-matching)
-- [Cover Letter Generator](#cover-letter-generator)
-- [LinkedIn Profile Review](#linkedin-profile-review)
-- [Future Features](#future-features)
-- [Example Use Cases](#example-use-cases)
-- [Technology Stack](#technology-stack)
-- [Getting Started](#getting-started)
-- [Privacy and Data Safety](#privacy-and-data-safety)
-- [Contributing](#contributing)
-- [License](#license)
+Job seekers often lose opportunities because of:
 
-## Problem
+- Resumes that fail ATS readability checks
+- Missing keywords from target job descriptions
+- Weak, repetitive, or vague achievements
+- Lack of measurable results
+- Generic applications across multiple roles
+- Limited access to affordable resume feedback
 
-Job seekers often face the following challenges:
+A strong resume can be overlooked simply because it is difficult to parse or does not clearly match the role.
 
-- Rejection happens before a human recruiter reviews the resume.
-- Many resumes are not optimized for applicant tracking systems.
-- Job descriptions contain important keywords that candidates miss.
-- Existing resumes use weak, vague, or repetitive phrases.
-- Candidates find it difficult to quantify achievements with metrics.
-- One resume is rarely suitable for every role or industry.
-- Manual resume improvement is time-consuming and expensive.
-- Professional feedback is not always accessible or affordable.
-- Tailored cover letters and LinkedIn profiles require additional effort.
-- Job seekers lack clear feedback on what to improve and why.
+## What It Solves
 
-A resume may contain excellent experience, but poor formatting or missing keywords can prevent it from reaching a recruiter.
+The platform provides a structured AI-assisted review process:
 
-## Solution
+1. Upload a resume.
+2. Validate and extract its content.
+3. Parse experience, skills, education, projects, and certifications.
+4. Calculate an estimated ATS compatibility score.
+5. Compare the resume with a job description.
+6. Highlight strengths, weaknesses, and missing keywords.
+7. Rewrite selected content with a professional tone.
+8. Generate cover letter and LinkedIn profile suggestions.
 
-AI Resume Reviewer provides a structured review process powered by artificial intelligence.
+## Core Features
 
-The platform will:
+### Resume Upload and Parsing
 
-1. Accept a resume from the user.
-2. Parse the resume into readable sections.
-3. Analyze the candidate's skills and experience.
-4. Compare the resume with an optional job description.
-5. Generate an ATS compatibility score.
-6. Identify strengths, weaknesses, missing skills, and formatting issues.
-7. Recommend specific, actionable improvements.
-8. Rewrite weak resume content while preserving facts.
-9. Generate role-specific cover letters.
-10. Help users improve job-description matching and LinkedIn profiles.
+- Supports PDF and DOCX files
+- Validates file type and size
+- Extracts resume sections and structured candidate data
+- Identifies contact information, experience, education, skills, and projects
 
-The goal is to give job seekers understandable, practical, and responsible AI feedback rather than generic suggestions.
+### ATS Score
 
-## Key Features
+- Estimated ATS compatibility score
+- Format and readability evaluation
+- Resume completeness check
+- Keyword alignment analysis
+- Action verb and achievement quality
+- Clear explanations and prioritized recommendations
 
-### 1. Resume Upload
-
-Users can upload resumes in common formats, including:
-
-- PDF
-- DOCX
-- TXT
-
-The upload process validates the file type and size before document processing begins.
-
-### 2. Resume Parsing
-
-The parser extracts structured information from the resume, such as:
-
-- Name and contact information
-- Professional summary
-- Work experience
-- Job titles and employment dates
-- Companies
-- Education
-- Skills
-- Certifications
-- Projects
-- Publications or achievements
-
-Resume parsing turns an unstructured document into structured data that can be analyzed and rewritten.
-
-### 3. ATS Score
-
-AI Resume Reviewer calculates an estimated ATS compatibility score based on resume quality and optionally a selected job description.
-
-The score may evaluate:
-
-- Section structure
-- Readability
-- Keyword coverage
-- Contact information
-- Work experience quality
-- Education formatting
-- Skill alignment
-- Date consistency
-- File and document compatibility
-- Use of bullets and measurable achievements
-- Overall formatting risks
-
-The final score is presented with category-level details instead of as an unexplained number.
-
-### 4. Resume Analysis
-
-The analysis engine provides:
+### Resume Analysis
 
 - Overall resume summary
-- Strengths and weaknesses
-- Missing or underrepresented skills
-- Action verb quality
-- Grammar and tone issues
-- Repetitive wording
-- Impact and achievement analysis
-- Keyword gaps
-- Formatting recommendations
+- Strengths and improvement areas
+- Grammar and repetition checks
+- Missing or weakly represented skills
 - Section-by-section feedback
-- Prioritized improvement suggestions
+- Role-specific keyword suggestions
 
-### 5. Resume Rewrite
+### Resume Rewrite
 
-The system rewrites resume content to improve:
+- Improves clarity and professional tone
+- Strengthens action verbs and results
+- Adds concise, impact-focused language
+- Preserves the user's original facts
+- Prevents unsupported experience or fabricated metrics
 
-- Clarity
-- Relevance
-- Professional tone
-- Use of action verbs
-- Quantifiable impact
-- ATS keyword alignment
-- Concision
-- Consistency
+### Job Matching
 
-Example transformation:
+- Matches resume content with a target job description
+- Calculates an overall match percentage
+- Lists matching and missing skills
+- Highlights qualification gaps
+- Suggests relevant resume improvements
+- Identifies important role-specific keywords
 
-**Before:**
+### Cover Letter Generator
 
-> Responsible for managing social media accounts and making posts.
+- Creates personalized letters from the resume and job description
+- Supports multiple tones and lengths
+- Includes relevant achievements and role requirements
+- Provides editable, user-controlled results
 
-**After:**
+### LinkedIn Profile Review
 
-> Managed and optimized social media campaigns across multiple platforms, increasing audience engagement and supporting brand growth.
+- Improves headline and About sections
+- Reviews experience descriptions and skills
+- Checks role and keyword alignment
+- Highlights inconsistencies with the resume
+- Suggests a stronger professional positioning
 
-The AI should rewrite only when users can validate the output, and it must not invent employers, degrees, metrics, or experience.
+## MVP Scope
 
-### 6. Job Matching
+The minimum viable product includes:
 
-Users can paste or upload a job description to compare it with their resume.
-
-The job-match feature may show:
-
-- Overall match percentage
-- Matching skills
-- Missing skills
-- Weakly represented experience
-- Important keywords
-- Qualification gaps
-- Recommended resume changes
-- Role-specific strengths
-- Suggested interview topics
-
-### 7. Cover Letter Generator
-
-The platform can generate customized cover letters from:
-
-- Resume content
-- Job description
-- Company information
-- Target role
-- Candidate goals
-- Preferred tone
-
-A cover letter should highlight relevant experience, explain interest in the role, and maintain an authentic professional voice.
-
-### 8. LinkedIn Profile Review
-
-The LinkedIn feature reviews and improves:
-
-- Profile headline
-- About section
-- Experience descriptions
-- Skills section
-- Keyword strategy
-- Profile consistency
-- Personal branding
-- Calls to action
-
-The feature will provide recommendations rather than claim to increase hiring results with certainty.
-
-## MVP (Minimum Viable Product)
-
-The first version should prioritize a complete, useful resume-review workflow.
-
-### MVP Features
-
-- User registration and authentication
-- Resume upload
-- PDF and DOCX parsing
-- Resume text extraction
-- Section identification
-- ATS score calculation
-- Resume strength and weakness analysis
-- Keyword analysis
+- User authentication
+- Resume upload and parsing
+- ATS compatibility analysis
+- Resume overview and recommendations
 - Job description matching
-- Resume rewrite suggestions
-- Copy-to-clipboard or downloadable revised resume
-- Review history
-- Basic usage limits
-
-### MVP User Flow
-
-1. A user creates an account or continues as a guest.
-2. The user uploads a resume.
-3. The system extracts and parses resume content.
-4. The user receives a resume overview and ATS score.
-5. The user optionally pastes a job description.
-6. The system identifies match details and missing keywords.
-7. The user selects sections to rewrite.
-8. The platform generates improved content.
-9. The user reviews, edits, and exports the final result.
+- AI-powered content rewriting
+- Cover letter generation
+- Analysis history
+- Razorpay-based premium plans
+- Copy or download generated content
 
 ## How It Works
 
@@ -233,274 +110,142 @@ The first version should prioritize a complete, useful resume-review workflow.
 Resume or Job Description
           |
           v
-Document Upload and Validation
+Upload and Validation
           |
           v
 Text Extraction and Parsing
           |
           v
-Structured Resume Data
-          |
-          v
 ATS and Keyword Analysis
           |
           v
-AI-Powered Recommendations
+AI Recommendations and Rewriting
           |
           v
-Rewrite, Job Match, and Export
+Job Match, Cover Letter, and LinkedIn Review
 ```
 
-## ATS Score
+## ATS Score Breakdown
 
-The ATS score should be treated as an estimated compatibility indicator, not a guaranteed result. Different employers and ATS providers use different rules and ranking systems.
-
-A recommended score view may include:
-
-| Category | Maximum Points | Description |
+| Category | Points | Evaluation |
 |---|---:|---|
-| Format and readability | 20 | Structure, spacing, section labels, and parsing compatibility |
-| Resume completeness | 15 | Presence of contact details, summary, experience, education, and skills |
-| Keyword alignment | 25 | Match between resume content and the target job description |
+| Format and readability | 20 | Structure, spacing, headings, and parsing compatibility |
+| Resume completeness | 15 | Contact details, summary, experience, education, and skills |
+| Keyword alignment | 25 | Match with the selected job description |
 | Experience quality | 20 | Action verbs, responsibilities, and measurable outcomes |
-| Grammar and clarity | 10 | Professional language and readability |
-| ATS compatibility | 10 | Standard headings and avoidable technical risks |
+| Grammar and clarity | 10 | Language, repetition, and readability |
+| ATS compatibility | 10 | Standard sections and avoidable formatting risks |
 
-The interface should explain the reason behind every deduction and provide a specific action the user can take.
+> The ATS score is an estimated compatibility indicator. It does not guarantee shortlisting or hiring, as every employer and ATS uses different rules.
 
-## Resume Analysis
-
-Each analysis can be organized by section:
-
-- **Contact details:** Verify name, email, phone number, location, and profile links.
-- **Professional summary:** Confirm relevance, clarity, and role targeting.
-- **Experience:** Check achievements, metrics, action verbs, and result-oriented writing.
-- **Skills:** Separate technical, professional, and transferable skills.
-- **Education:** Check degree names, institutions, dates, and relevant coursework.
-- **Projects:** Verify project descriptions, technologies, links, and outcomes.
-- **Certifications:** Highlight valid, relevant, and current certifications.
-- **Formatting:** Identify columns, icons, tables, images, headers, or unusual layouts that may reduce parsing quality.
-
-## Job Matching
-
-The job-match engine can use a combination of:
-
-- Keyword extraction
-- Skill normalization
-- Semantic similarity
-- Section-level matching
-- Experience relevance
-- Requirement classification
-- Resume-to-job comparison
-
-The system should distinguish between:
-
-- Required skills
-- Preferred skills
-- Tools and technologies
-- Years of experience
-- Qualifications
-- Responsibilities
-- Soft skills
-- Industry terminology
-
-This distinction prevents the platform from suggesting irrelevant or unsupported changes.
-
-## Cover Letter Generator
-
-A typical generated cover letter should include:
-
-1. Professional greeting
-2. Position and company interest
-3. Relevant qualifications
-4. Two or three strongest matching achievements
-5. Connection between candidate experience and role needs
-6. Short closing statement
-7. Professional sign-off
-
-Users should be able to control tone and length, such as:
-
-- Formal
-- Professional
-- Friendly
-- Concise
-- Executive
-
-## LinkedIn Profile Review
-
-The LinkedIn review feature can analyze profile content for:
-
-- Job-title alignment
-- Professional headline quality
-- Summary structure
-- Relevant keywords
-- Skills and endorsements
-- Experience consistency
-- Recommendations or achievements
-- Geographic and role targeting
-
-It should compare LinkedIn content with the resume and identify contradictions or missing opportunities.
-
-## Future Features
-
-### Career Intelligence
+## Future Roadmap
 
 - Multiple resume versions
-- Industry-specific recommendations
-- Role-level salary information
-- Skill demand analysis
-- Career path suggestions
-- Resume portfolio dashboard
-
-### AI and Personalization
-
-- Personalized writing style
-- Resume templates optimized for different roles
-- Custom AI career coaching
-- Interview preparation from resume and job description
-- Mock interview question generation
-- Answer evaluation
-
-### Integrations
-
-- LinkedIn import
+- Resume templates for different industries
+- LinkedIn profile import
+- Interview questions based on resume and job description
+- AI interview practice
 - Job board integrations
-- Google Drive and OneDrive support
-- GitHub profile analysis
-- Portfolio and project link review
-- Cloud document export
-
-### Enterprise and Platform Features
-
-- Team accounts
-- HR feedback collection
-- Career-center dashboards
-- Institution or university accounts
-- Bulk resume review for career counselors
-- API access
-- Multi-language support
-- Secure document storage controls
-
-## Example Use Cases
-
-### Recent Graduate
-
-The user can:
-
-- Build a stronger entry-level summary
-- Highlight projects and coursework
-- Improve internship descriptions
-- Add relevant skills
-- Generate an entry-level cover letter
-
-### Career Switcher
-
-The user can:
-
-- Identify transferable skills
-- Rewrite experience for a new role
-- Highlight measurable achievements
-- Understand qualification gaps
-- Customize a resume for a target career
-
-### Experienced Professional
-
-The user can:
-
-- Reduce irrelevant resume detail
-- Improve leadership language
-- Quantify business impact
-- Target executive or specialist roles
-- Create a stronger LinkedIn profile
-
-### International Applicant
-
-The user can:
-
-- Improve professional English
-- Adapt resume terminology
-- Clarify work authorization information
-- Review country-specific formatting choices
-- Optimize keyword usage
+- GitHub and portfolio analysis
+- Multi-language resume support
+- Career dashboard and skill-gap tracking
+- Team and university accounts
 
 ## Technology Stack
 
-The final implementation may use:
-
-- **Frontend:** React or Next.js
+- **Framework:** Next.js with the App Router
+- **Language:** TypeScript
 - **Styling:** Tailwind CSS
-- **Backend:** Node.js or Python
-- **AI:** Large language model APIs
-- **Document Processing:** PDF and DOCX parsers
-- **Database:** PostgreSQL
-- **Authentication:** OAuth or JWT
-- **File Storage:** Cloud object storage
-- **Search:** Full-text search or vector search
-- **Deployment:** Docker and a cloud platform
+- **UI Library:** shadcn/ui
+- **Forms:** React Hook Form
+- **Validation:** Zod
+- **State Management:** Zustand
+- **Database:** Supabase PostgreSQL
+- **Authentication:** Auth.js
+- **Storage:** Supabase Storage
+- **AI:** Google Gemini and Groq API
+- **Payments:** Razorpay
+- **Deployment:** Vercel
 
-The exact stack can change during implementation.
-
-## Getting Started
+## Project Setup
 
 ### Prerequisites
 
-- Node.js or Python, depending on the backend implementation
-- Package manager such as npm or pnpm
-- PostgreSQL
-- AI provider API credentials
-- Optional PDF/DOCX parsing dependencies
+- Node.js 20 or later
+- npm or pnpm
+- A Supabase project
+- Gemini and Groq API keys
+- Razorpay test credentials
 
-### Installation
+### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ReactWithRajesh/ai-resume-reviewer.git
 cd ai-resume-reviewer
 ```
 
-Then follow the setup instructions for the selected frontend and backend after application scaffolding is added.
+### 2. Install Dependencies
 
-## Privacy and Data Safety
+```bash
+npm install
+```
 
-Resume data can contain sensitive personal information. The platform should be designed with privacy in mind:
+### 3. Configure Environment Variables
 
-- Encrypt data in transit and at rest
-- Do not use user resumes for model training without explicit consent
-- Allow users to delete uploaded documents and analysis history
-- Automatically expire old uploads
-- Use least-privilege access
-- Avoid unnecessary collection of personal data
-- Clearly disclose third-party AI processing
-- Mask or remove sensitive values from logs
-- Follow applicable privacy regulations
+Create `.env.local` in the project root:
 
-## Responsible AI Guidelines
+```env
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+AUTH_SECRET=
+GEMINI_API_KEY=
+GROQ_API_KEY=
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+RAZORPAY_WEBHOOK_SECRET=
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+```
 
-AI Resume Reviewer should:
+Never commit real API keys or secrets to the repository.
 
-- Preserve factual accuracy
-- Clearly label generated suggestions
-- Never fabricate experience or credentials
-- Explain major score calculations
-- Avoid demographic or protected-characteristic assumptions
-- Avoid guaranteeing hiring outcomes
-- Allow human review and editing
-- Recommend that users verify all generated information
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+### 5. Available Commands
+
+```bash
+npm run dev     # Start the local development server
+npm run build   # Create a production build
+npm run start   # Run the production build
+npm run lint    # Check code quality
+```
+
+## Privacy and Responsible AI
+
+- Resume data should be encrypted in transit and at rest.
+- AI providers must not receive data beyond the required processing scope.
+- Generated content must be clearly marked for user review.
+- The AI must not invent employment history, degrees, or metrics.
+- Users should be able to delete uploads and analysis history.
+- The platform should avoid hiring guarantees and protected-characteristic assumptions.
 
 ## Contributing
 
-Contributions can include:
+Contributions are welcome.
 
-- Resume parsing improvements
-- ATS rule recommendations
-- Prompt and evaluation improvements
-- UI and accessibility enhancements
-- Bug fixes and test coverage
-- Documentation
-- Privacy and security reviews
-- Language support
+1. Fork the repository.
+2. Create a feature branch.
+3. Commit your changes.
+4. Open a pull request with a clear description.
 
-Please open an issue before large changes so that the implementation plan can be discussed first.
+Please open an issue first for large architectural or feature changes.
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE).
+Licensed under the [MIT License](LICENSE).
